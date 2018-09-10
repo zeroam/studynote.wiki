@@ -43,3 +43,8 @@
   - 설치되어 있지 않으면 `apt-get install genisoimage`로 설치
   - `genisoimage -r -J -o boot.iso /boot` - boot 폴더 밑의 모든 파일 boot.iso파일로 생성
   - `mount -o loop boot.iso /media/iso/` -boot.iso 파일을 /media/iso 파일에 마운트
+
+  <hr>
+
+  ### 참조문서
+  - [우재남(2017) [이것이 우분투 리눅스다] 한빛 미디어](http://www.hanbit.co.kr/store/books/look.php?p_code=B6815940952)
