@@ -7,7 +7,7 @@
 ## 목차
 >해당 목차는  [원본페이지](https://github.com/zeroam/studynote/wiki/%5BJSP%5D%ED%9A%8C%EC%9B%90%EC%A0%9C-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EA%B5%AC%ED%98%84)에서만 적용 됩니다.
 
-- [환경 설정](환경-설정#)
+- [환경 설정](#환경-설정)
     + [자바 프로젝트의 web.xml 수정](#자바-프로젝트의-webxml-수정)
     + [commandURI.properties 파일 생성](#commanduriproperties-파일-생성)
 - [UML 다이어그램](#uml-다이어그램)
