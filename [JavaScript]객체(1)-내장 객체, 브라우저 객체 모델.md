@@ -28,7 +28,7 @@
 ## 내장 객체
 - 내장 객체 생성
   - 참조 변수(인스턴스 네임) = new 생성 함수()
-- #### 날짜 정보 객체
+- ### 날짜 정보 객체
   - 현재 날짜 : var t = new Date()
   - 특정 날짜
     - var t = new Date("년/월/일")
@@ -37,7 +37,7 @@
     - 날짜 정보를 가져올 떄(get)
     - 날짜 정보를 수정할 때(set)
     - <>FullYear(), <>Month(), <>Date(), <>Day(), <>Hours(), <>Minutes(), <>Seconds(), <>Time()
-- #### 숫자 객체
+- ### 숫자 객체
   - var 참조변수 = new Number(값); 또는 var 참조변수 = 값;
   - Number 객체의 속성
     - MAX_VALUE, MIN_VALUE, NaN
@@ -60,7 +60,7 @@
     - Math.PI : 원주율 상수를 반환
   - 난수를 발생시켜 원하는 구간 정수의 값 구하기
     - Math.floor(Math.random()*(최대값 - 최소값 + 1) + 최소값;
-- #### 배열 객체(Array Object)
+- ### 배열 객체(Array Object)
   - 여러개의 데이터를 하나의 장소에 저장
   -기본형
     - var 참조변수 = new Array(); 참조변수[0] = 값1, 참조변수[1] = 값2, ...
@@ -81,7 +81,7 @@
     - shift() : 첫번째 인덱스에 저장된 데이터를 삭제
     - unshift(newdata): 가장 앞의 인덱스에 새 데이터를 삽입
     - length : 데이터 개수 반환
-- #### 문자 객체(String Object)
+- ### 문자 객체(String Object)
   - 문자 객체 생성법
     - var 참조변수 = new String(문자형데이터);
     - var 참조변수 = 문자형데이터;
@@ -108,7 +108,7 @@ concat("새로운문자") : 새로운 문자열 결합
     - g : 발생할 모든 pattern에 대한 전역 검색
     - i : 대/소문자 구분 안함
     - m: 여러 줄 검색 (참고)
-- #### 정규 표현 객체(RegExp)
+- ### 정규 표현 객체(RegExp)
   - 입력 요소에 데이터를 규칙에 맞게 작성했는지 판단해서 알려주는 객체
   - 기본형
     - var 참조변수 = new RegExp(패턴, 검색옵션)
@@ -145,7 +145,7 @@ concat("새로운문자") : 새로운 문자열 결합
     - location
     - history
     - navigator
-- #### window 객체 메서드 종류
+- ### window 객체 메서드 종류
   - open() : 새창을 열 때 사용
     - window.open("url경로", "name", "specs")
     - name
@@ -176,7 +176,7 @@ concat("새로운문자") : 새로운 문자열 결합
   - setTimeout() : 일정 간격으로 한 번만 실행문을 실행시킬 때 사용
     - 한 번만 실행하지만 재귀 함수 호출을 사용하면 setInterval() 메서드처럼 사용할 수 있다.
     - var 참조변수 = setTimeout("스크립트 실행문", 시간 간격)
-- #### screen 객체
+- ### screen 객체
   - 사용자의 모니터 정보(속성)을 제공하는 객체
   - 기본형 > screen.속성;
   - screen 객체의 속성 종류
@@ -185,7 +185,7 @@ concat("새로운문자") : 새로운 문자열 결합
     - screen.availWidth : 작업 표시줄을 제외한 화면의 너비값 반환
     - screen.availHeight : 작업 표시줄을 제외한 화면의 높이값 반환
     - screen.colorDepth : 사용자 모니터가 표현 가능한 컬러 bit를 반환
-- #### location 객체
+- ### location 객체
   - 사용자 브라우저의 주소 창에 url에 대한 정보(속성)와 새로 고침 기능(메서드)을 제공하는 객체
   - 기본형 > location.속성; 또는 location.메서드();
   - location 객체 속성 / 메서드 종류
@@ -197,14 +197,14 @@ concat("새로운문자") : 새로운 문자열 결합
     - location.protocol : URL에 프로토콜을 반환
     - location.search : URL에 쿼리(요청 값)을 반환
     - location.reload() : 새로고침
-- #### history 객체
+- ### history 객체
   - 기본형 > history.메서드; 또는 history.속성;
   - history 메서드/속성 종류
     - history.back() : 이전 방문한 페이지로 이동
     - history.forward() : 다음 방문한 페이지로 이동
     - history.go(이동 숫자) : 이동 숫자가 -2이면 2단계 이전 페이지로 이동
     - length : 방문 기록에 저장된 목록의 개수를 반환
-- #### navigator 객체
+- ### navigator 객체
   - 현재 방문자가 사용하는 브라우저의 정보와 운영체제의 정보를 제공하는 객체
   - 기본형 > navigator.속성;
   - navigator 속성
