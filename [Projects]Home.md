@@ -6,11 +6,11 @@
 
 <br/>
 
-#### <a href="blog.do?cate=Projects&title=교보문고 자동 출석 체크 코드">교보문고 자동 출석 체크 코드</a>
+#### <a href="blog.do?cate=Projects&title=교보문고 자동 출석체크">교보문고 자동 출석 체크 코드</a>
 
 <br/>
 
-#### <a href="blog.do?cate=Projects&title=웹 페이지를 재귀적으로 다운받는 프로그램">웹 페이지를 재귀적으로 다운받는 프로그램</a>
+#### <a href="blog.do?cate=Projects&title=웹페이지를 재귀적으로 다운받는 프로그램">웹 페이지를 재귀적으로 다운받는 프로그램</a>
 
 <br/>
 
@@ -22,7 +22,6 @@
 
 <br/>
 
-#### <a href="blog.do?cate=Projects&title=미국식 날짜 파일 이름을 유럽식 날짜로 바꾸기">미국식 날짜 파일 이름을 유럽식 날짜로 바꾸기</a>
+#### <a href="blog.do?cate=Projects&title=전화번호와 이메일 주소 추출하기">전화번호와 이메일 주소 추출하기</a>
 
 <br/>
-
